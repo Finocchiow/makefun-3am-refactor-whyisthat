@@ -4,7 +4,10 @@
 [![rank](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/Finocchiow/makefun-3am-refactor-whyisthat/rank.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 [![reward](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/Finocchiow/makefun-3am-refactor-whyisthat/reward.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 
-3,000 lines deleted; 12 remain, in charge of everything.
+3,000 lines deleted at 3 a.m. that nobody asked anyone to touch;
+the 12 left standing now handle payroll, weather, and morale.
+Peer review chose this over a billing-module draft whose punch
+line arrived a clause too early to surprise anyone.
 
 ## Run it
 
