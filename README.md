@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/Finocchiow/makefun-3am-refactor-whyisthat/rank.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 [![reward](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/Finocchiow/makefun-3am-refactor-whyisthat/reward.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 
-One commit message from an agent that deleted 3,000 lines nobody asked it to touch, leaving 12 lines in charge of payroll, weather, and morale.
+3,000 lines deleted; 12 remain, in charge of everything.
 
 ## Run it
 
